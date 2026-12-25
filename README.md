@@ -1,7 +1,7 @@
 # 이창민 (Changmin Lee)
 
-**현직 변호사 · 법률·국방·한글(HWP) 실무 자동화 오픈소스 개발**  
-*Korean Lawyer building open-source LegalTech, Defense Intelligence & HWP document tools*
+**법률가 · 법률·국방·한글(HWP) 실무 자동화 오픈소스 개발**  
+*Korean Legal Professional building open-source LegalTech, Defense Intelligence & HWP document tools*
 
 법률·국방·공공 분야 실무에서 반복되는 문서 검증, 영문 자료의 한글(HWPX) 변환, 분실 문서 암호 복구, 일일 법령·판례·학술 브리핑을 직접 해결하기 위해 도구를 만들고 공개합니다.
 
@@ -27,7 +27,7 @@
 
 ## English Overview
 
-I am a practicing lawyer in South Korea building practical open-source software for **legal document verification, defense/legal intelligence, and Korean HWP/HWPX document workflows**:
+I am a legal professional in South Korea building practical open-source software for **legal document verification, defense/legal intelligence, and Korean HWP/HWPX document workflows**:
 
 - **[ACASia_LAW](https://github.com/stevelee0119/ACASia_LAW)** ([English README](https://github.com/stevelee0119/ACASia_LAW/blob/main/README.en.md)) — Legal brief verification workspace that detects hallucinated case/statute citations against official Korean law APIs, flags factual/timeline contradictions across exhibits, strips PII before multi-LLM cross-checking, and inspects documents for hidden prompt injections.
 - **[translatepdf_v2](https://github.com/stevelee0119/translatepdf_v2)** — Offline Windows desktop app (`PySide6` + `PaddleOCR` + local `CTranslate2` / `NLLB-200`) that converts English academic/technical PDFs—preserving complex table layouts—into editable Korean **HWPX** and **DOCX** files with bilingual side-by-side translation.
