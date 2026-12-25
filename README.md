@@ -1,4 +1,4 @@
-# 이창민 (Changmin Lee)
+# Steve
 
 **법률가 · 법률·국방·한글(HWP) 실무 자동화 오픈소스 개발**  
 *Korean Legal Professional building open-source LegalTech, Defense Intelligence & HWP document tools*
